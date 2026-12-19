@@ -1,0 +1,92 @@
+# 🚀 365 Days of Coding & Problem Solving
+
+![Challenge](https://img.shields.io/badge/Challenge-365%20Days-success)
+![Daily Target](https://img.shields.io/badge/Daily%20Target-5%20Questions-orange)
+![Languages](https://img.shields.io/badge/Languages-Multiple-blue)
+![Status](https://img.shields.io/badge/Status-In%20Progress-brightgreen)
+
+A public record of my **365-day coding and problem-solving journey**.
+
+My target is to solve and document **5 questions every day**. I will practise across different topics, programming languages, tools, and technical areas. There is no fixed topic sequence—the focus is on consistency, understanding, and continuous improvement.
+
+## 🎯 Challenge Goals
+
+- Solve and upload 5 questions every day.
+- Practise a flexible mix of programming and technical topics.
+- Improve logical thinking and problem-solving skills.
+- Write, test, and refine solutions.
+- Learn from mistakes and track progress publicly.
+- Build consistency through regular GitHub contributions.
+
+## 📊 Live Progress
+
+The table and statistics below are **generated automatically** from the folders in `Daily-Solutions/` whenever changes are pushed to the `main` branch.
+
+<!-- DAILY_PROGRESS_START -->
+**Progress will appear here after the first daily folder is uploaded.**
+
+<!-- DAILY_PROGRESS_END -->
+
+## 🧭 What I May Practise
+
+My practice is not restricted to a fixed roadmap. It may include:
+
+- Python and other programming languages
+- Data Structures and Algorithms
+- SQL and database concepts
+- Data Science and Machine Learning
+- Artificial Intelligence
+- Aptitude and logical reasoning
+- Programming fundamentals and small experiments
+- Other technical topics I explore
+
+## 📁 Repository Structure
+
+```text
+365-Days-of-Coding/
+├── Daily-Solutions/
+│   ├── Day-001/
+│   │   ├── Q1.py
+│   │   ├── Q2.py
+│   │   ├── Q3.py
+│   │   ├── Q4.py
+│   │   └── Q5.py
+│   └── Day-002/
+│       ├── Q1.py
+│       └── ...
+├── scripts/
+│   └── update_readme.py
+├── .github/
+│   └── workflows/
+│       └── update-readme.yml
+└── README.md
+```
+
+Each `Day-XXX` folder contains that day's solutions. The language and topic can vary from one question to another.
+
+## ✅ How I Organise Each Day
+
+1. Create a folder such as `Daily-Solutions/Day-001/`.
+2. Add the solutions as separate files, for example `Q1.py`, `Q2.sql`, or `Q3.js`.
+3. Test the solutions before uploading.
+4. Commit and push the folder to GitHub.
+5. GitHub Actions updates the progress section in this README.
+
+**Counting rule:** the progress generator counts supported code/notebook files inside each `Day-XXX` folder (including subfolders). A day is marked complete when it contains **at least 5 counted solution files**. A folder with 1–4 files is marked in progress.
+
+## 🛠️ Tools
+
+- Git and GitHub
+- Visual Studio Code
+- Python (for the README progress generator)
+- GitHub Actions (for automatic README updates)
+
+## 🌱 My Commitment
+
+**5 questions a day. Different topics. One year of consistent learning.**
+
+The goal is not simply to collect solved questions or green contribution squares. It is to understand the problems, improve my approach, and become a stronger problem solver over time.
+
+---
+
+⭐ Thanks for visiting my learning journey!
