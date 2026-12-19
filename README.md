@@ -1,19 +1,19 @@
 # 🚀 365 Days of Coding & Problem Solving
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=CODE.%20LEARN.%20REPEAT.&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=180\&section=header\&text=CODE.%20LEARN.%20REPEAT.\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" /> \</p>
+# 🚀 365 Days of Coding & Problem Solving
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Challenge-365%20Days-success?style=for-the-badge](https://img.shields.io/badge/Challenge-365%20Days-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Daily%20Target-5%20Questions-orange?style=for-the-badge](https://img.shields.io/badge/Daily%20Target-5%20Questions-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Languages-Multiple-blue?style=for-the-badge](https://img.shields.io/badge/Languages-Multiple-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Progress-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-brightgreen?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=365+Days+of+Coding;5+Questions+Every+Day;Code+%7C+Learn+%7C+Repeat" />
+</p>
 
-\<p align="center">
-&#x20; \<b>💻 One Day • Five Questions • Continuous Growth\</b>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/365%20Days-Coding%20Challenge-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Daily%20Target-5%20Questions-success?style=for-the-badge" />
+</p>
 
 ---
 
