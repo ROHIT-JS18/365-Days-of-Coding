@@ -23,8 +23,18 @@ My target is to solve and document **5 questions every day**. I will practise ac
 The table and statistics below are **generated automatically** from the folders in `Daily-Solutions/` whenever changes are pushed to the `main` branch.
 
 <!-- DAILY_PROGRESS_START -->
-**Progress will appear here after the first daily folder is uploaded.**
+**Days completed:** 0/365  
+**Days started:** 0  
+**Questions uploaded:** 0/1825  
+**Days remaining:** 365  
+**Question target progress:** 0.0%  
+**Completed-day progress:** 0.0%
 
+| Day | Questions | Status | Solutions |
+|---|---:|---|---|
+| No daily folders yet | 0 | Waiting for Day-001 | — |
+
+> A day is counted as complete when it contains at least **5 supported solution files**.
 <!-- DAILY_PROGRESS_END -->
 
 ## 🧭 What I May Practise
