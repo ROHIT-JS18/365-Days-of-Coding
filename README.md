@@ -1,34 +1,33 @@
 # 🚀 365 Days of Coding & Problem Solving
 
-![Challenge](https://img.shields.io/badge/Challenge-365%20Days-success)
-![Daily Target](https://img.shields.io/badge/Daily%20Target-5%20Questions-orange)
-![Languages](https://img.shields.io/badge/Languages-Multiple-blue)
-![Status](https://img.shields.io/badge/Status-In%20Progress-brightgreen)
-
-\<!-- Animated typing banner -->
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key)!" alt="Typing SVG" /> \</p>
-
-\<!-- Programmer banner -->
-
 \<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=CODE.%20LEARN.%20REPEAT.&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=180\&section=header\&text=CODE.%20LEARN.%20REPEAT.\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" /> \</p>
 
-\<!-- Technology logos -->
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key)" alt="Typing SVG" /> \</p>
 
-\<h2 align="center">⚡ Technologies & Tools\</h2>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Challenge-365%20Days-success?style=for-the-badge](https://img.shields.io/badge/Challenge-365%20Days-success?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Daily%20Target-5%20Questions-orange?style=for-the-badge](https://img.shields.io/badge/Daily%20Target-5%20Questions-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Languages-Multiple-blue?style=for-the-badge](https://img.shields.io/badge/Languages-Multiple-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Progress-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-brightgreen?style=for-the-badge)" />
+\</p>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode\&theme=dark\&perline=10)" /> \</p>
+\<p align="center">
+&#x20; \<b>💻 One Day • Five Questions • Continuous Growth\</b>
+\</p>
 
-\<!-- Coding motto -->
-
-\<h3 align="center">   💻 One Day • Five Questions • Continuous Growth \</h3>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/365-Days_of_Coding-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/365-Days_of_Coding-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Goal-5_Questions_Daily-238636?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/Goal-5_Questions_Daily-238636?style=for-the-badge\&logo=leetcode\&logoColor=white)" /> \</p>
-
+---
 
 A public record of my **365-day coding and problem-solving journey**.
 
 My target is to solve and document **5 questions every day**. I will practise across different topics, programming languages, tools, and technical areas. There is no fixed topic sequence—the focus is on consistency, understanding, and continuous improvement.
+
+## 👨‍💻 About This Challenge
+
+- **Duration:** 365 Days
+- **Daily Target:** 5 Questions
+- **Total Target:** 1,825 Questions
+- **Approach:** Flexible topics and programming languages
+- **Tracking:** GitHub Actions
 
 ## 🎯 Challenge Goals
 
@@ -41,22 +40,24 @@ My target is to solve and document **5 questions every day**. I will practise ac
 
 ## 📊 Live Progress
 
-The table and statistics below are **generated automatically** from the folders in `Daily-Solutions/` whenever changes are pushed to the `main` branch.
+The statistics below are **generated automatically** from the folders in `Daily-Solutions/` whenever changes are pushed to the `main` branch.
 
-<!-- DAILY_PROGRESS_START -->
-**Days completed:** 0/365  
-**Days started:** 0  
-**Questions uploaded:** 0/1825  
-**Days remaining:** 365  
-**Question target progress:** 0.0%  
+\<!-- DAILY_PROGRESS_START -->
+
+**Days completed:** 0/365
+**Days started:** 0
+**Questions uploaded:** 0/1825
+**Days remaining:** 365
+**Question target progress:** 0.0%
 **Completed-day progress:** 0.0%
 
-| Day | Questions | Status | Solutions |
-|---|---:|---|---|
-| No daily folders yet | 0 | Waiting for Day-001 | — |
+| Day                  | Questions | Status              | Solutions |
+| -------------------- | --------: | ------------------- | --------- |
+| No daily folders yet |         0 | Waiting for Day-001 | —         |
 
 > A day is counted as complete when it contains at least **5 supported solution files**.
-<!-- DAILY_PROGRESS_END -->
+
+\<!-- DAILY_PROGRESS_END -->
 
 ## 🧭 What I May Practise
 
@@ -71,29 +72,57 @@ My practice is not restricted to a fixed roadmap. It may include:
 - Programming fundamentals and small experiments
 - Other technical topics I explore
 
+## ⚡ Technologies & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode\&theme=dark\&perline=10)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+\</p>
+
 ## 📁 Repository Structure
 
 ```text
 365-Days-of-Coding/
+│
 ├── Daily-Solutions/
 │   ├── Day-001/
 │   │   ├── Q1.py
 │   │   ├── Q2.py
-│   │   ├── Q3.py
+│   │   ├── Q3.sql
 │   │   ├── Q4.py
-│   │   └── Q5.py
-│   └── Day-002/
-│       ├── Q1.py
-│       └── ...
+│   │   └── Q5.js
+│   │
+│   ├── Day-002/
+│   │   ├── Q1.py
+│   │   └── ...
+│   │
 ├── scripts/
 │   └── update_readme.py
+│
 ├── .github/
 │   └── workflows/
 │       └── update-readme.yml
+│
 └── README.md
 ```
 
 Each `Day-XXX` folder contains that day's solutions. The language and topic can vary from one question to another.
+
+## 📅 Daily Coding Archive
+
+\<!-- DAILY_ARCHIVE_START -->
+
+| Day                | Solutions                                      |
+| ------------------ | ---------------------------------------------- |
+| No submissions yet | Your first day will appear here automatically. |
+
+\<!-- DAILY_ARCHIVE_END -->
 
 ## ✅ How I Organise Each Day
 
@@ -103,21 +132,31 @@ Each `Day-XXX` folder contains that day's solutions. The language and topic can 
 4. Commit and push the folder to GitHub.
 5. GitHub Actions updates the progress section in this README.
 
-**Counting rule:** the progress generator counts supported code/notebook files inside each `Day-XXX` folder (including subfolders). A day is marked complete when it contains **at least 5 counted solution files**. A folder with 1–4 files is marked in progress.
+**Counting rule:** The progress generator counts supported code/notebook files inside each `Day-XXX` folder, including subfolders. A day is marked complete when it contains **at least 5 counted solution files**. A folder with 1–4 files is marked in progress.
 
 ## 🛠️ Tools
 
 - Git and GitHub
 - Visual Studio Code
-- Python (for the README progress generator)
-- GitHub Actions (for automatic README updates)
+- Python
+- GitHub Actions
 
 ## 🌱 My Commitment
 
-**5 questions a day. Different topics. One year of consistent learning.**
+> 5 questions a day. Different topics. One year of consistent learning.
 
 The goal is not simply to collect solved questions or green contribution squares. It is to understand the problems, improve my approach, and become a stronger problem solver over time.
 
 ---
 
-⭐ Thanks for visiting my learning journey!
+\<p align="center">
+&#x20; \<b>1,825 Questions • 365 Days • Endless Opportunities to Improve 🚀\</b>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my coding journey!
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
+\</p>
