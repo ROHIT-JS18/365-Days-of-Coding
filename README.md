@@ -1,7 +1,5 @@
 # 🚀 365 Days of Coding & Problem Solving
 
-# 🚀 365 Days of Coding & Problem Solving
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark" />
 </p>
@@ -80,16 +78,16 @@ My practice is not restricted to a fixed roadmap. It may include:
 
 ## ⚡ Technologies & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode\&theme=dark\&perline=10)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark&perline=10" alt="Technology and development tools" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 ## 📁 Repository Structure
 
@@ -120,15 +118,6 @@ My practice is not restricted to a fixed roadmap. It may include:
 
 Each `Day-XXX` folder contains that day's solutions. The language and topic can vary from one question to another.
 
-## 📅 Daily Coding Archive
-
-\<!-- DAILY_ARCHIVE_START -->
-
-| Day                | Solutions                                      |
-| ------------------ | ---------------------------------------------- |
-| No submissions yet | Your first day will appear here automatically. |
-
-\<!-- DAILY_ARCHIVE_END -->
 
 ## ✅ How I Organise Each Day
 
@@ -155,14 +144,16 @@ The goal is not simply to collect solved questions or green contribution squares
 
 ---
 
-\<p align="center">
-&#x20; \<b>1,825 Questions • 365 Days • Endless Opportunities to Improve 🚀\</b>
-\</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my coding journey!
-\</p>
+<p align="center">
+  <b>1,825 Questions • 365 Days • Endless Opportunities to Improve 🚀</b>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my coding journey!
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer banner" />
+</p>
+
