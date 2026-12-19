@@ -72,6 +72,12 @@ My practice is not restricted to a fixed roadmap. It may include:
 - Programming fundamentals and small experiments
 - Other technical topics I explore
 
+<p align="center">
+  <img width="350"
+  src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+  />
+</p>
+
 ## ⚡ Technologies & Tools
 
 \<p align="center">
