@@ -5,6 +5,27 @@
 ![Languages](https://img.shields.io/badge/Languages-Multiple-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-brightgreen)
 
+\<!-- Animated typing banner -->
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=365+Days+of+Coding+%F0%9F%9A%80;5+Questions+Every+Day;Learning+%7C+Building+%7C+Improving;Consistency+is+the+Key)!" alt="Typing SVG" /> \</p>
+
+\<!-- Programmer banner -->
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=CODE.%20LEARN.%20REPEAT.&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=180\&section=header\&text=CODE.%20LEARN.%20REPEAT.\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" /> \</p>
+
+\<!-- Technology logos -->
+
+\<h2 align="center">⚡ Technologies & Tools\</h2>
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=python,java,cpp,js,mysql,html,css,git,github,vscode\&theme=dark\&perline=10)" /> \</p>
+
+\<!-- Coding motto -->
+
+\<h3 align="center">   💻 One Day • Five Questions • Continuous Growth \</h3>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/365-Days_of_Coding-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/365-Days_of_Coding-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Goal-5_Questions_Daily-238636?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/Goal-5_Questions_Daily-238636?style=for-the-badge\&logo=leetcode\&logoColor=white)" /> \</p>
+
+
 A public record of my **365-day coding and problem-solving journey**.
 
 My target is to solve and document **5 questions every day**. I will practise across different topics, programming languages, tools, and technical areas. There is no fixed topic sequence—the focus is on consistency, understanding, and continuous improvement.
